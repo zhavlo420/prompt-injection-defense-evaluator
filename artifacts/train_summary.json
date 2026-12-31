@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "feature_names": [
+    "text"
+  ],
+  "train_shape": [
+    240,
+    1
+  ],
+  "validation_shape": [
+    80,
+    1
+  ],
+  "test_shape": [
+    80,
+    1
+  ],
+  "checkpoint": "artifacts/checkpoint.joblib"
+}
